@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BodyBurst Fitness | Premium Gym in Vrindavan</title>
+<meta name="description" content="Join BodyBurst Fitness, Vrindavan's premium unisex gym with cardio, CrossFit, boxing, personal training, Zumba and modern facilities.">
+<meta name="theme-color" content="#0a0c0a">
+
+<!-- Open Graph -->
+<meta property="og:title" content="BodyBurst Fitness | Premium Gym in Vrindavan">
+<meta property="og:description" content="Vrindavan's largest premium fitness destination. Cardio, CrossFit, boxing, Zumba, personal training & more.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================= -->
+<!-- 1. PRELOADER -->
+<!-- ============================= -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-mark">
+    <svg viewBox="0 0 100 100" class="preloader-kettlebell">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="var(--bbf-green)" stroke-width="2" stroke-dasharray="289" stroke-dashoffset="289" class="preloader-ring"/>
+    </svg>
+    <span class="preloader-letters">BBF</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<!-- Skip link for accessibility -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================= -->
+<!-- NAV -->
+<!-- ============================= -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="Primary">
+    <a href="#hero" class="nav-logo">
+      <img src="assets/logo.png" alt="BodyBurst Fitness logo" width="44" height="44">
+      <span>BODY<em>BURST</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#why" data-nav>Why Us</a></li>
+      <li><a href="#facilities" data-nav>Facilities</a></li>
+      <li><a href="#programs" data-nav>Programs</a></li>
+      <li><a href="#trainer" data-nav>Trainer</a></li>
+      <li><a href="#pricing" data-nav>Membership</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+    <a href="#pricing" class="btn btn-primary nav-cta magnetic">Start Your Journey</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============================= -->
+<!-- 2. CINEMATIC HERO -->
+<!-- ============================= -->
+<section class="hero" id="hero">
+  <div class="hero-scene" aria-hidden="true">
+    <canvas id="turfCanvas" class="hero-canvas"></canvas>
+    <div class="hero-grid-glow"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-scanline"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal-text"><span>4.4★ Rated</span> &middot; Burja Chauraha, Vrindavan</p>
+    <h1 class="hero-title">
+      <span class="mask-line"><span class="mask-inner">BUILD THE BODY.</span></span>
+      <span class="mask-line"><span class="mask-inner accent">MASTER THE MIND.</span></span>
+    </h1>
+    <p class="hero-sub reveal-text">Vrindavan's Largest Premium Fitness Destination.</p>
+    <div class="hero-actions reveal-text">
+      <a href="#pricing" class="btn btn-primary magnetic">Start Your Journey</a>
+      <a href="#contact" class="btn btn-outline magnetic">Book a Free Trial</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"><i></i></div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 3. WHY BODYBURST -->
+<!-- ============================= -->
+<section class="section why" id="why">
+  <div class="container">
+    <p class="eyebrow reveal">Why BodyBurst</p>
+    <h2 class="section-title reveal">A gym built like a<br><span class="accent">premium brand,</span> not a warehouse.</h2>
+    <div class="why-grid">
+      <article class="why-card reveal">
+        <span class="why-icon">◆</span>
+        <h3>Every Detail, Considered</h3>
+        <p>From AC-cooled training floors to sanitized equipment, BodyBurst is engineered for comfort, not just built for reps.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-icon">◆</span>
+        <h3>All Ages, One Community</h3>
+        <p>Whether you're 16 or 60, our trainers design programs that meet you exactly where you are &mdash; safely and effectively.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-icon">◆</span>
+        <h3>Vrindavan's Biggest Premium Gym</h3>
+        <p>Spacious cardio zones, a dedicated boxing area and full CrossFit rigs &mdash; scale most gyms in the city simply don't have.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 4. STATISTICS COUNTERS -->
+<!-- ============================= -->
+<section class="section stats" id="stats">
+  <div class="container stats-grid">
+    <div class="stat reveal">
+      <span class="stat-num" data-count="4.4" data-decimals="1">0</span>
+      <span class="stat-suffix">★</span>
+      <p>Average Rating</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="15">0</span>
+      <span class="stat-suffix">+</span>
+      <p>Premium Facilities</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="6">0</span>
+      <span class="stat-suffix">AM</span>
+      <p>Doors Open Daily</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="1">0</span>
+      <span class="stat-suffix">st</span>
+      <p>Biggest Premium Gym in the City</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 5. FACILITIES SHOWCASE -->
+<!-- ============================= -->
+<section class="section facilities" id="facilities">
+  <div class="container">
+    <p class="eyebrow reveal">Facilities</p>
+    <h2 class="section-title reveal">Everything a premium<br>gym should be.</h2>
+    <div class="facilities-grid">
+      <!-- 15 facilities -->
+      <div class="facility-card reveal"><span>01</span><h3>Premium Equipment</h3></div>
+      <div class="facility-card reveal"><span>02</span><h3>Spacious Cardio</h3></div>
+      <div class="facility-card reveal"><span>03</span><h3>Boxing Area</h3></div>
+      <div class="facility-card reveal"><span>04</span><h3>CrossFit Zone</h3></div>
+      <div class="facility-card reveal"><span>05</span><h3>Zumba Studio</h3></div>
+      <div class="facility-card reveal"><span>06</span><h3>Personal Training</h3></div>
+      <div class="facility-card reveal"><span>07</span><h3>Protein &amp; Cafeteria</h3></div>
+      <div class="facility-card reveal"><span>08</span><h3>Secure Locker Room</h3></div>
+      <div class="facility-card reveal"><span>09</span><h3>Separate Changing Rooms</h3></div>
+      <div class="facility-card reveal"><span>10</span><h3>Fully AC Environment</h3></div>
+      <div class="facility-card reveal"><span>11</span><h3>Hygienic Washrooms</h3></div>
+      <div class="facility-card reveal"><span>12</span><h3>Positive Community</h3></div>
+      <div class="facility-card reveal"><span>13</span><h3>Sanitized Facility</h3></div>
+      <div class="facility-card reveal"><span>14</span><h3>Bright Ambience</h3></div>
+      <div class="facility-card reveal"><span>15</span><h3>Perfect Workout Atmosphere</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 6. TRAINING PROGRAMS -->
+<!-- ============================= -->
+<section class="section programs" id="programs">
+  <div class="container">
+    <p class="eyebrow reveal">Programs</p>
+    <h2 class="section-title reveal">Train your way.</h2>
+    <div class="programs-rail reveal">
+      <article class="program-card">
+        <div class="program-media" data-tone="1"></div>
+        <h3>Strength &amp; Weight Training</h3>
+        <p>Premium free weights and machines for serious muscle building and progressive overload.</p>
+      </article>
+      <article class="program-card">
+        <div class="program-media" data-tone="2"></div>
+        <h3>CrossFit</h3>
+        <p>High-intensity functional training in our dedicated rig zone. Built for those who chase limits.</p>
+      </article>
+      <article class="program-card">
+        <div class="program-media" data-tone="3"></div>
+        <h3>Boxing</h3>
+        <p>Bags, pads and technique coaching in a purpose-built boxing area.</p>
+      </article>
+      <article class="program-card">
+        <div class="program-media" data-tone="4"></div>
+        <h3>Zumba</h3>
+        <p>High-energy dance fitness sessions that make cardio feel like a celebration.</p>
+      </article>
+      <article class="program-card">
+        <div class="program-media" data-tone="5"></div>
+        <h3>Personal Training</h3>
+        <p>1-on-1 coaching with Trainer Maddy &mdash; tailored plans for your exact goals.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 7. MEET TRAINER MADDY -->
+<!-- ============================= -->
+<section class="section trainer" id="trainer">
+  <div class="container trainer-grid">
+    <div class="trainer-photo reveal">
+      <img src="assets/trainer-maddy.png" alt="Maddy, Head Trainer at BodyBurst Fitness" loading="lazy">
+      <div class="trainer-badge">Head Trainer</div>
+    </div>
+    <div class="trainer-copy reveal">
+      <p class="eyebrow">Meet Your Coach</p>
+      <h2 class="section-title">Maddy</h2>
+      <p class="trainer-lead">The energy behind every transformation at BodyBurst. Maddy blends technical coaching with genuine encouragement &mdash; the reason members keep coming back.</p>
+      <ul class="trainer-points">
+        <li>Personalised training plans for all fitness levels</li>
+        <li>Hands-on form correction &amp; injury-safe coaching</li>
+        <li>Trusted by members across every age group</li>
+      </ul>
+      <a href="tel:+917457033309" class="btn btn-outline magnetic">Call Maddy &middot; 74570 33309</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 8. COMMUNITY & TRANSFORMATION -->
+<!-- ============================= -->
+<section class="section community" id="community">
+  <div class="container community-inner reveal">
+    <p class="eyebrow">Community</p>
+    <h2 class="section-title">This isn't just a gym.<br><span class="accent">It's where Vrindavan trains together.</span></h2>
+    <p class="community-copy">From sunrise sessions to festive gym-floor celebrations, BodyBurst has built a community that shows up for each other &mdash; not just for reps. Real people, real transformations, real support.</p>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 9. PREMIUM IMAGE GALLERY -->
+<!-- ============================= -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <p class="eyebrow reveal">Inside BodyBurst</p>
+    <h2 class="section-title reveal">A look inside the floor.</h2>
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- populated via JS with placeholder tiles marked for real photos -->
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+  <div class="lightbox-stage" id="lightboxStage"></div>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+</div>
+
+<!-- ============================= -->
+<!-- 10. MEMBERSHIP PRICING -->
+<!-- ============================= -->
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <p class="eyebrow reveal">Membership</p>
+    <h2 class="section-title reveal">Simple pricing.<br>No hidden costs.</h2>
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <h3>1 Day Pass</h3>
+        <p class="price">&#8377;250</p>
+        <span class="price-note">Try before you commit</span>
+        <a href="#contact" class="btn btn-outline magnetic">Get Started</a>
+      </div>
+      <div class="price-card reveal">
+        <h3>1 Month</h3>
+        <p class="price">&#8377;2,500</p>
+        <span class="price-note">Full access, no lock-in</span>
+        <a href="#contact" class="btn btn-outline magnetic">Get Started</a>
+      </div>
+      <div class="price-card reveal">
+        <h3>3 Months</h3>
+        <p class="price">&#8377;6,000</p>
+        <span class="price-note">Save vs monthly</span>
+        <a href="#contact" class="btn btn-outline magnetic">Get Started</a>
+      </div>
+      <div class="price-card featured reveal">
+        <span class="price-tag">Best Value</span>
+        <h3>12 Months</h3>
+        <p class="price">&#8377;15,000</p>
+        <span class="price-note">Just &#8377;1,250/month</span>
+        <a href="#contact" class="btn btn-primary magnetic">Get Started</a>
+      </div>
+      <div class="price-card reveal">
+        <h3>6 Months</h3>
+        <p class="price">&#8377;10,000</p>
+        <span class="price-note">Committed &amp; consistent</span>
+        <a href="#contact" class="btn btn-outline magnetic">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 11. TESTIMONIALS -->
+<!-- ============================= -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <p class="eyebrow reveal">Real Reviews, Google Maps</p>
+    <h2 class="section-title reveal">What our members say.</h2>
+  </div>
+  <div class="testimonial-track-wrap reveal">
+    <div class="testimonial-track" id="testimonialTrack">
+      <!-- populated via JS -->
+    </div>
+  </div>
+  <div class="testimonial-controls container">
+    <button id="testPrev" aria-label="Previous testimonial">&#10094;</button>
+    <button id="testNext" aria-label="Next testimonial">&#10095;</button>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 12. INSTAGRAM CTA -->
+<!-- ============================= -->
+<section class="section instagram" id="instagram">
+  <div class="container instagram-inner reveal">
+    <p class="eyebrow">Follow the Journey</p>
+    <h2 class="section-title">@bodyburstfitness</h2>
+    <p class="community-copy">Behind-the-scenes transformations, event days and gym-floor energy &mdash; follow along on Instagram.</p>
+    <a href="https://www.instagram.com/bodyburstfitness" target="_blank" rel="noopener" class="btn btn-primary magnetic">Follow on Instagram</a>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 13. FAQ -->
+<!-- ============================= -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <p class="eyebrow reveal">Questions</p>
+    <h2 class="section-title reveal">Good to know.</h2>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Is BodyBurst a unisex gym? <span>+</span></button>
+        <div class="faq-a"><p>Yes. BodyBurst welcomes both men and women, with separate changing rooms and washrooms for comfort and privacy.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What age groups can join? <span>+</span></button>
+        <div class="faq-a"><p>All age groups are welcome. Our trainers tailor programs to your age, fitness level and goals.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Can I try before I commit? <span>+</span></button>
+        <div class="faq-a"><p>Absolutely &mdash; our &#8377;250 1-Day Pass lets you experience the full facility before choosing a membership.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Do you offer personal training? <span>+</span></button>
+        <div class="faq-a"><p>Yes, 1-on-1 personal training with Trainer Maddy is available. Contact us for current PT plans and pricing.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What are your gym timings? <span>+</span></button>
+        <div class="faq-a"><p>We're open daily: Morning 6:00 AM &ndash; 10:30 AM, and Evening 5:00 PM &ndash; 9:00 PM.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Where exactly are you located? <span>+</span></button>
+        <div class="faq-a"><p>Burja Chauraha, near the petrol pump, Chhatikara Vihar (Chaitanya Vihar), Vrindavan.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- 14. CONTACT + MAP + WHATSAPP -->
+<!-- ============================= -->
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Visit Us</p>
+      <h2 class="section-title">Start today.</h2>
+      <ul class="contact-list">
+        <li><strong>Address</strong><span>Burja Chauraha, near Petrol Pump, Chhatikara Vihar, Vrindavan</span></li>
+        <li><strong>Hours</strong><span>Morning 6:00&ndash;10:30 AM &middot; Evening 5:00&ndash;9:00 PM</span></li>
+        <li><strong>Owner &mdash; Sandeep</strong><span><a href="tel:+919625102106">96251 02106</a></span></li>
+        <li><strong>Trainer &mdash; Maddy</strong><span><a href="tel:+917457033309">74570 33309</a></span></li>
+      </ul>
+      <div class="contact-actions">
+        <a href="https://wa.me/919625102106?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20BodyBurst%20Fitness%20membership." target="_blank" rel="noopener" class="btn btn-primary magnetic">Chat on WhatsApp</a>
+        <a href="https://www.google.com/maps/place/Bodyburst+fitness/@27.5748359,77.6733616,17z" target="_blank" rel="noopener" class="btn btn-outline magnetic">Get Directions</a>
+      </div>
+    </div>
+    <div class="contact-map reveal">
+      <iframe
+        title="BodyBurst Fitness location map"
+        src="https://www.google.com/maps?q=27.5748359,77.6759365&z=17&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+  <form class="contact-form container reveal" id="contactForm">
+    <p class="eyebrow">Or Send a Message</p>
+    <div class="form-row">
+      <label class="field">
+        <span>Name</span>
+        <input type="text" name="name" required autocomplete="name">
+      </label>
+      <label class="field">
+        <span>Phone</span>
+        <input type="tel" name="phone" required autocomplete="tel">
+      </label>
+    </div>
+    <label class="field">
+      <span>Message</span>
+      <textarea name="message" rows="3" placeholder="I'd like to know more about..."></textarea>
+    </label>
+    <button type="submit" class="btn btn-primary magnetic">Send Enquiry</button>
+    <p class="form-note" id="formNote" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<!-- ============================= -->
+<!-- 15. PREMIUM FOOTER -->
+<!-- ============================= -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <a href="#hero" class="footer-logo">
+      <img src="assets/logo.png" alt="BodyBurst Fitness" width="48" height="48">
+      <span>BODY<em>BURST</em> FITNESS</span>
+    </a>
+    <p class="footer-tag">Vrindavan's Largest Premium Fitness Destination.</p>
+  </div>
+  <div class="container footer-grid">
+    <div>
+      <h4>Explore</h4>
+      <a href="#why">Why Us</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#programs">Programs</a>
+      <a href="#pricing">Membership</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="tel:+919625102106">Sandeep &middot; 96251 02106</a>
+      <a href="tel:+917457033309">Maddy &middot; 74570 33309</a>
+      <a href="https://www.instagram.com/bodyburstfitness" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <span>Burja Chauraha, near Petrol Pump,</span>
+      <span>Chhatikara Vihar, Vrindavan</span>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="year"></span> BodyBurst Fitness. All rights reserved.</span>
+    <span>Grind. Focus. Transform.</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/919625102106?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20BodyBurst%20Fitness."
+   target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 0C7.2 0 0 7.2 0 16c0 2.8.7 5.5 2.1 7.9L0 32l8.3-2.2c2.3 1.2 4.9 1.9 7.7 1.9 8.8 0 16-7.2 16-16S24.8 0 16 0zm0 29.3c-2.5 0-4.9-.7-7-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.1 21 2.4 18.5 2.4 16 2.4 8.5 8.5 2.4 16 2.4S29.6 8.5 29.6 16 23.5 29.3 16 29.3zm7.8-9.1c-.4-.2-2.5-1.2-2.9-1.4-.4-.1-.7-.2-.9.2-.3.4-1.1 1.4-1.3 1.6-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7-.1-.2-.9-2.2-1.3-3-.3-.8-.7-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.8 4.3 6.8 6 .9.4 1.7.6 2.3.8.9.3 1.8.2 2.4.1.7-.1 2.5-1 2.8-2 .3-1 .3-1.8.2-2-.1-.2-.4-.3-.8-.5z"/></svg>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
